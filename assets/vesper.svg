@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="title">
+<title id="title">Vesper | React, TypeScript, Node.js, SQLite and WebRTC</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".28"><stop stop-color="#0d0c20"/><stop offset=".55" stop-color="#16112e"/><stop offset="1" stop-color="#50318b"/></linearGradient>
+ <linearGradient id="fold" x2=".3" y2="1"><stop stop-color="#f3eaff"/><stop offset="1" stop-color="#9251ee"/></linearGradient>
+ <style>g text{font:600 18px 'Segoe UI',Arial,sans-serif;fill:#e4dafa;text-anchor:middle;stroke:none}</style>
+</defs>
+<rect width="1200" height="220" rx="16" fill="url(#sky)"/>
+<circle cx="1010" cy="111" r="74" fill="#d2bbff"/>
+<circle cx="1010" cy="111" r="89" fill="none" stroke="#cbb4ff" opacity=".3"/>
+<path fill="#6948a1" d="M630 220 790 111 844 144 931 83 1000 149 1044 118 1089 132 1200 66V203Q1200 220 1184 220Z"/>
+<path fill="#372664" d="M540 220 752 152 813 168 903 115 985 163 1075 85 1134 131 1200 106V203Q1200 220 1184 220Z"/>
+<path fill="#171330" d="M620 220 768 182 798 187 860 165 943 197 1035 161 1074 170 1164 113 1200 137V204Q1200 220 1184 220Z"/>
+<path fill="#faf4ff" d="M815 39l3 13 13 3-13 3-3 13-3-13-13-3 13-3zM1135 38l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+<circle cx="675" cy="16" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="812" cy="87" r="1" fill="#eee3ff" opacity=".65"/><circle cx="949" cy="79" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1086" cy="71" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="730" cy="63" r="1" fill="#eee3ff" opacity=".65"/><circle cx="867" cy="55" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1004" cy="47" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="1141" cy="39" r="1" fill="#eee3ff" opacity=".65"/><circle cx="785" cy="31" r="1" fill="#eee3ff" opacity=".65"/><circle cx="922" cy="23" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="1059" cy="94" r="1" fill="#eee3ff" opacity=".65"/><circle cx="703" cy="86" r="1" fill="#eee3ff" opacity=".65"/><circle cx="840" cy="78" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="977" cy="70" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1114" cy="62" r="1" fill="#eee3ff" opacity=".65"/><circle cx="758" cy="54" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="895" cy="46" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1032" cy="38" r="1" fill="#eee3ff" opacity=".65"/><circle cx="676" cy="30" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="813" cy="22" r="1" fill="#eee3ff" opacity=".65"/><circle cx="950" cy="93" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1087" cy="85" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="731" cy="77" r="1" fill="#eee3ff" opacity=".65"/><circle cx="868" cy="69" r="1" fill="#eee3ff" opacity=".65"/><circle cx="1005" cy="61" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="1142" cy="53" r="1" fill="#eee3ff" opacity=".65"/><circle cx="786" cy="45" r="1" fill="#eee3ff" opacity=".65"/><circle cx="923" cy="37" r="1.6" fill="#eee3ff" opacity=".65"/><circle cx="1060" cy="29" r="1" fill="#eee3ff" opacity=".65"/><circle cx="704" cy="21" r="1" fill="#eee3ff" opacity=".65"/>
+<path fill="url(#fold)" d="M48 42l38 16 19 32 19-32 38-16-57 87z"/>
+<path fill="#8843da" d="M48 42l57 48v39z"/><path fill="#c9a3ff" d="M162 42l-57 48v39z"/>
+<text x="192" y="111" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="15" fill="white">VESPER</text>
+<g transform="translate(52,149)" fill="#251e40" stroke="#5e4c88">
+  <rect x="0" width="84" height="34" rx="8"/><text x="42" y="23">React</text>
+  <rect x="94" width="128" height="34" rx="8"/><text x="158" y="23">TypeScript</text>
+  <rect x="232" width="95" height="34" rx="8"/><text x="279" y="23">Node.js</text>
+  <rect x="337" width="87" height="34" rx="8"/><text x="380" y="23">SQLite</text>
+  <rect x="434" width="111" height="34" rx="8"/><text x="489" y="23">WebRTC</text>
+</g>
+</svg>

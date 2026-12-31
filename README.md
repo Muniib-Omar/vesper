@@ -1,4 +1,4 @@
-# Vesper
+# ![Vesper — React, TypeScript, Node.js, SQLite and WebRTC](assets/vesper.svg)
 
 **Find the last teammate without breaking up the party.**
 
@@ -7,6 +7,12 @@ Vesper is a Windows gaming app for players who want to form a team, talk during 
 **Alpha 0.22** · Windows x64 · Private technical preview · Fictional accounts
 
 ![Vesper Friends screen with direct messages, joined servers and three Play Beacons showing open seats](assets/friends.png)
+
+## What players can do
+
+- **Find teammates.** Browse open seats by game, mode and region, or receive a private offer when a compatible spot opens.
+- **Stay connected.** Switch between conversations and community channels while a search runs in the background.
+- **Play again.** Save a squad by mutual agreement and schedule another session across time zones.
 
 ## One seat left
 
@@ -56,6 +62,12 @@ flowchart TD
 | WebRTC | Generated audio and video transmitted between local clients |
 
 The test suites overlap. Physical device routing, two-computer calls and extended stability testing remain open. The private alpha has no public installer or external beta.
+
+## Next milestones
+
+- Test headset switching, background voice and screen sharing during gameplay on two trusted computers.
+- Break down the 23 missed searches by cause and test whether earlier standby offers improve readiness.
+- Run multi-hour stability tests and verify accessibility across mixed display scales.
 
 ## Project ownership
 
